@@ -1,0 +1,161 @@
+Component: ARM Compiler 5.06 update 5 (build 528) Tool: armlink [4d35e2]
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x080005cd
+
+  Load Region LR_1 (Base: 0x08000000, Size: 0x00003168, Max: 0xffffffff, ABSOLUTE, COMPRESSED[0x00002dd8])
+
+    Execution Region ER_RO (Base: 0x08000000, Size: 0x00002c7c, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x00000150   Data   RO           20    RESET               startup_stm32f10x_cl.o
+    0x08000150   0x00000008   Code   RO          343  * !!!main             c_w.l(__main.o)
+    0x08000158   0x00000034   Code   RO          549    !!!scatter          c_w.l(__scatter.o)
+    0x0800018c   0x0000005a   Code   RO          547    !!dczerorl2         c_w.l(__dczerorl2.o)
+    0x080001e6   0x00000002   PAD
+    0x080001e8   0x0000001c   Code   RO          551    !!handler_zi        c_w.l(__scatter_zi.o)
+    0x08000204   0x00000002   Code   RO          417    .ARM.Collect$$libinit$$00000000  c_w.l(libinit.o)
+    0x08000206   0x00000000   Code   RO          424    .ARM.Collect$$libinit$$00000002  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          426    .ARM.Collect$$libinit$$00000004  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          429    .ARM.Collect$$libinit$$0000000A  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          431    .ARM.Collect$$libinit$$0000000C  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          433    .ARM.Collect$$libinit$$0000000E  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          436    .ARM.Collect$$libinit$$00000011  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          438    .ARM.Collect$$libinit$$00000013  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          440    .ARM.Collect$$libinit$$00000015  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          442    .ARM.Collect$$libinit$$00000017  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          444    .ARM.Collect$$libinit$$00000019  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          446    .ARM.Collect$$libinit$$0000001B  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          448    .ARM.Collect$$libinit$$0000001D  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          450    .ARM.Collect$$libinit$$0000001F  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          452    .ARM.Collect$$libinit$$00000021  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          454    .ARM.Collect$$libinit$$00000023  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          456    .ARM.Collect$$libinit$$00000025  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          460    .ARM.Collect$$libinit$$0000002C  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          462    .ARM.Collect$$libinit$$0000002E  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          464    .ARM.Collect$$libinit$$00000030  c_w.l(libinit2.o)
+    0x08000206   0x00000000   Code   RO          466    .ARM.Collect$$libinit$$00000032  c_w.l(libinit2.o)
+    0x08000206   0x00000002   Code   RO          467    .ARM.Collect$$libinit$$00000033  c_w.l(libinit2.o)
+    0x08000208   0x00000002   Code   RO          487    .ARM.Collect$$libshutdown$$00000000  c_w.l(libshutdown.o)
+    0x0800020a   0x00000000   Code   RO          500    .ARM.Collect$$libshutdown$$00000002  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000000   Code   RO          502    .ARM.Collect$$libshutdown$$00000004  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000000   Code   RO          505    .ARM.Collect$$libshutdown$$00000007  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000000   Code   RO          508    .ARM.Collect$$libshutdown$$0000000A  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000000   Code   RO          510    .ARM.Collect$$libshutdown$$0000000C  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000000   Code   RO          513    .ARM.Collect$$libshutdown$$0000000F  c_w.l(libshutdown2.o)
+    0x0800020a   0x00000002   Code   RO          514    .ARM.Collect$$libshutdown$$00000010  c_w.l(libshutdown2.o)
+    0x0800020c   0x00000000   Code   RO          381    .ARM.Collect$$rtentry$$00000000  c_w.l(__rtentry.o)
+    0x0800020c   0x00000000   Code   RO          394    .ARM.Collect$$rtentry$$00000002  c_w.l(__rtentry2.o)
+    0x0800020c   0x00000006   Code   RO          406    .ARM.Collect$$rtentry$$00000004  c_w.l(__rtentry4.o)
+    0x08000212   0x00000000   Code   RO          396    .ARM.Collect$$rtentry$$00000009  c_w.l(__rtentry2.o)
+    0x08000212   0x00000004   Code   RO          397    .ARM.Collect$$rtentry$$0000000A  c_w.l(__rtentry2.o)
+    0x08000216   0x00000000   Code   RO          399    .ARM.Collect$$rtentry$$0000000C  c_w.l(__rtentry2.o)
+    0x08000216   0x00000008   Code   RO          400    .ARM.Collect$$rtentry$$0000000D  c_w.l(__rtentry2.o)
+    0x0800021e   0x00000002   Code   RO          421    .ARM.Collect$$rtexit$$00000000  c_w.l(rtexit.o)
+    0x08000220   0x00000000   Code   RO          469    .ARM.Collect$$rtexit$$00000002  c_w.l(rtexit2.o)
+    0x08000220   0x00000004   Code   RO          470    .ARM.Collect$$rtexit$$00000003  c_w.l(rtexit2.o)
+    0x08000224   0x00000006   Code   RO          471    .ARM.Collect$$rtexit$$00000004  c_w.l(rtexit2.o)
+    0x0800022a   0x00000002   PAD
+    0x0800022c   0x000001cc   Code   RO            4    .text               P0toP1.o
+    0x080003f8   0x000001d4   Code   RO           12    .text               system_stm32f10x.o
+    0x080005cc   0x00000040   Code   RO           21  * .text               startup_stm32f10x_cl.o
+    0x0800060c   0x00000006   Code   RO          341    .text               c_w.l(heapauxi.o)
+    0x08000612   0x0000004a   Code   RO          408    .text               c_w.l(sys_stackheap_outer.o)
+    0x0800065c   0x00000012   Code   RO          410    .text               c_w.l(exit.o)
+    0x0800066e   0x00000002   PAD
+    0x08000670   0x00000008   Code   RO          418    .text               c_w.l(libspace.o)
+    0x08000678   0x0000000c   Code   RO          479    .text               c_w.l(sys_exit.o)
+    0x08000684   0x00000002   Code   RO          490    .text               c_w.l(use_no_semi.o)
+    0x08000686   0x00000000   Code   RO          492    .text               c_w.l(indicate_semi.o)
+    0x08000686   0x00000002   PAD
+    0x08000688   0x00000020   Code   RO           25    i.ClearTouchP0      TouchP0P1.lib(p0p1shell.o)
+    0x080006a8   0x00000040   Code   RO           26    i.DrawPit           TouchP0P1.lib(p0p1shell.o)
+    0x080006e8   0x0000002c   Code   RO           58    i.GLCD_SetCursor    TouchP0P1.lib(touchgrafik.o)
+    0x08000714   0x000000a4   Code   RO           61    i.GLCD_Write_Command  TouchP0P1.lib(touchgrafik.o)
+    0x080007b8   0x000000a4   Code   RO           62    i.GLCD_Write_Data   TouchP0P1.lib(touchgrafik.o)
+    0x0800085c   0x00000014   Code   RO           63    i.GLCD_Write_Data16  TouchP0P1.lib(touchgrafik.o)
+    0x08000870   0x00000116   Code   RO          168    i.GPIO_Init         TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000986   0x00000002   PAD
+    0x08000988   0x00000090   Code   RO          170    i.GPIO_PinRemapConfig  TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000a18   0x00000012   Code   RO          172    i.GPIO_ReadInputDataBit  TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000a2a   0x00000004   Code   RO          175    i.GPIO_ResetBits    TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000a2e   0x00000004   Code   RO          176    i.GPIO_SetBits      TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000a32   0x0000000a   Code   RO          179    i.GPIO_WriteBit     TouchP0P1.lib(stm32f10x_gpio.o)
+    0x08000a3c   0x0000001c   Code   RO           64    i.Get_Status_Touch  TouchP0P1.lib(touchgrafik.o)
+    0x08000a58   0x000000dc   Code   RO           27    i.InitP0P1          TouchP0P1.lib(p0p1shell.o)
+    0x08000b34   0x00000120   Code   RO           28    i.InitTouchP0P1     TouchP0P1.lib(p0p1shell.o)
+    0x08000c54   0x0000006c   Code   RO           65    i.InitTouchScreen   TouchP0P1.lib(touchgrafik.o)
+    0x08000cc0   0x000001b8   Code   RO           66    i.Initial_GLCD_Hardware  TouchP0P1.lib(touchgrafik.o)
+    0x08000e78   0x000002e8   Code   RO           67    i.Initial_GLCD_Vertikal  TouchP0P1.lib(touchgrafik.o)
+    0x08001160   0x00000050   Code   RO           29    i.PitCatched        TouchP0P1.lib(p0p1shell.o)
+    0x080011b0   0x000000e4   Code   RO           30    i.PrintHeadline     TouchP0P1.lib(p0p1shell.o)
+    0x08001294   0x00000020   Code   RO          205    i.RCC_APB1PeriphClockCmd  TouchP0P1.lib(stm32f10x_rcc.o)
+    0x080012b4   0x00000020   Code   RO          206    i.RCC_APB1PeriphResetCmd  TouchP0P1.lib(stm32f10x_rcc.o)
+    0x080012d4   0x00000020   Code   RO          207    i.RCC_APB2PeriphClockCmd  TouchP0P1.lib(stm32f10x_rcc.o)
+    0x080012f4   0x00000020   Code   RO          208    i.RCC_APB2PeriphResetCmd  TouchP0P1.lib(stm32f10x_rcc.o)
+    0x08001314   0x00000018   Code   RO          294    i.SPI_Cmd           TouchP0P1.lib(stm32f10x_spi.o)
+    0x0800132c   0x00000058   Code   RO          301    i.SPI_I2S_DeInit    TouchP0P1.lib(stm32f10x_spi.o)
+    0x08001384   0x00000012   Code   RO          302    i.SPI_I2S_GetFlagStatus  TouchP0P1.lib(stm32f10x_spi.o)
+    0x08001396   0x00000004   Code   RO          306    i.SPI_I2S_SendData  TouchP0P1.lib(stm32f10x_spi.o)
+    0x0800139a   0x0000003c   Code   RO          307    i.SPI_Init          TouchP0P1.lib(stm32f10x_spi.o)
+    0x080013d6   0x00000002   PAD
+    0x080013d8   0x0000001c   Code   RO           31    i.SetTouchP0        TouchP0P1.lib(p0p1shell.o)
+    0x080013f4   0x000000cc   Code   RO           32    i.ShowMSBLSB        TouchP0P1.lib(p0p1shell.o)
+    0x080014c0   0x00000148   Code   RO           33    i.ShowP0P1Pits      TouchP0P1.lib(p0p1shell.o)
+    0x08001608   0x0000001c   Code   RO           34    i.SysTick_Handler   TouchP0P1.lib(p0p1shell.o)
+    0x08001624   0x000000d0   Code   RO           68    i.TCS_Average_X_Y   TouchP0P1.lib(touchgrafik.o)
+    0x080016f4   0x00000090   Code   RO           69    i.TCS_SPI_ReadPos   TouchP0P1.lib(touchgrafik.o)
+    0x08001784   0x00000064   Code   RO           70    i.TCS_SPI_Write     TouchP0P1.lib(touchgrafik.o)
+    0x080017e8   0x00000114   Code   RO           35    i.TSC_P0P1Refresh   TouchP0P1.lib(p0p1shell.o)
+    0x080018fc   0x000004ec   Code   RO           36    i.TSC_TouchHandle   TouchP0P1.lib(p0p1shell.o)
+    0x08001de8   0x00000038   Code   RO           37    i.TouchP0P1Service  TouchP0P1.lib(p0p1shell.o)
+    0x08001e20   0x00000016   Code   RO           75    i.clearScreen       TouchP0P1.lib(touchgrafik.o)
+    0x08001e36   0x00000002   PAD
+    0x08001e38   0x00000014   Code   RO           38    i.delay_ms          TouchP0P1.lib(p0p1shell.o)
+    0x08001e4c   0x0000000c   Code   RO           78    i.getScreenDir      TouchP0P1.lib(touchgrafik.o)
+    0x08001e58   0x0000001c   Code   RO           79    i.getTSCtouched     TouchP0P1.lib(touchgrafik.o)
+    0x08001e74   0x0000000c   Code   RO           80    i.getTSCx           TouchP0P1.lib(touchgrafik.o)
+    0x08001e80   0x000000f4   Code   RO           81    i.getTSCxy          TouchP0P1.lib(touchgrafik.o)
+    0x08001f74   0x0000000c   Code   RO           82    i.getTSCy           TouchP0P1.lib(touchgrafik.o)
+    0x08001f80   0x00000160   Code   RO           83    i.lcd_icon_Ver      TouchP0P1.lib(touchgrafik.o)
+    0x080020e0   0x00000034   Code   RO           85    i.lcd_printStr_Ver  TouchP0P1.lib(touchgrafik.o)
+    0x08002114   0x0000012c   Code   RO           86    i.line              TouchP0P1.lib(touchgrafik.o)
+    0x08002240   0x00000038   Code   RO           87    i.plotDot           TouchP0P1.lib(touchgrafik.o)
+    0x08002278   0x0000005e   Code   RO           88    i.plotFilledRect    TouchP0P1.lib(touchgrafik.o)
+    0x080022d6   0x00000002   PAD
+    0x080022d8   0x00000040   Code   RO          143    i.print             TouchP0P1.lib(touchprint.o)
+    0x08002318   0x00000028   Code   RO          144    i.printAt           TouchP0P1.lib(touchprint.o)
+    0x08002340   0x000000b6   Code   RO           93    i.rectan            TouchP0P1.lib(touchgrafik.o)
+    0x080023f6   0x00000002   PAD
+    0x080023f8   0x0000000c   Code   RO           94    i.setScreenDir      TouchP0P1.lib(touchgrafik.o)
+    0x08002404   0x0000000c   Code   RO          149    i.setTextcolor      TouchP0P1.lib(touchprint.o)
+    0x08002410   0x000000e8   Code   RO           95    i.text_7x11         TouchP0P1.lib(touchgrafik.o)
+    0x080024f8   0x00000034   Code   RO           96    i.textxy            TouchP0P1.lib(touchgrafik.o)
+    0x0800252c   0x00000730   Data   RO           98    .constdata          TouchP0P1.lib(touchgrafik.o)
+    0x08002c5c   0x00000020   Data   RO          545    Region$$Table       anon$$obj.o
+
+
+    Execution Region ER_RW (Base: 0x20000000, Size: 0x000004ec, Max: 0xffffffff, ABSOLUTE, COMPRESSED[0x0000015c])
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00000014   Data   RW           13    .data               system_stm32f10x.o
+    0x20000014   0x00000478   Data   RW           39    .data               TouchP0P1.lib(p0p1shell.o)
+    0x2000048c   0x00000054   Data   RW           99    .data               TouchP0P1.lib(touchgrafik.o)
+    0x200004e0   0x0000000c   Data   RW          150    .data               TouchP0P1.lib(touchprint.o)
+
+
+    Execution Region ER_ZI (Base: 0x200004ec, Size: 0x0000099c, Max: 0xffffffff, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x200004ec   0x00000338   Zero   RW           97    .bss                TouchP0P1.lib(touchgrafik.o)
+    0x20000824   0x00000060   Zero   RW          419    .bss                c_w.l(libspace.o)
+    0x20000884   0x00000004   PAD
+    0x20000888   0x00000200   Zero   RW           19    HEAP                startup_stm32f10x_cl.o
+    0x20000a88   0x00000400   Zero   RW           18    STACK               startup_stm32f10x_cl.o
+

@@ -1,0 +1,10 @@
+.\objects\p0top1.o: P0toP1.c
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.3.0\Device\Include\stm32f10x.h
+.\objects\p0top1.o: .\RTE\_Target_1\RTE_Components.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.5.0\CMSIS\Core\Include\core_cm3.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.5.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.5.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.5.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.3.0\Device\Include\system_stm32f10x.h
+.\objects\p0top1.o: C:\Keil_v5\ARM\PACK\TBZ\MCB32\1.0.1\TouchP0P1D\TouchP0P1.h

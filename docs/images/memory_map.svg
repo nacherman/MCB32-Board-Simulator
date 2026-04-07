@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 820" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect width="620" height="820" fill="#FFFFFF"/>
+<rect x="160" y="40" width="320" height="70" rx="6" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="320.0" y="69.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">System Control</text>
+<text x="320.0" y="89.0" text-anchor="middle" font-size="11" fill="#374151">NVIC, SCB, SysTick</text>
+<text x="146" y="79.0" text-anchor="end" font-size="11" font-family="'Consolas', 'SF Mono', monospace" fill="#374151">0xE000E000+</text>
+<text x="494" y="79.0" font-size="11" fill="#374151" font-style="italic">Core Periph</text>
+<text x="320.0" y="126.5" text-anchor="middle" font-size="10" fill="#374151" font-style="italic">reserved</text>
+<rect x="160" y="135" width="320" height="70" rx="6" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="320.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">Bit-Band Alias Region</text>
+<text x="320.0" y="184.0" text-anchor="middle" font-size="11" fill="#374151">Peripherie → bit-addressable</text>
+<text x="146" y="174.0" text-anchor="end" font-size="11" font-family="'Consolas', 'SF Mono', monospace" fill="#374151">0x42000000</text>
+<text x="494" y="174.0" font-size="11" fill="#374151" font-style="italic">32 MB Alias</text>
+<text x="320.0" y="221.5" text-anchor="middle" font-size="10" fill="#374151" font-style="italic">reserved</text>
+<rect x="160" y="230" width="320" height="100" rx="6" fill="#FFF7ED" stroke="#F97316" stroke-width="1.5"/>
+<text x="320.0" y="274.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">Peripheral Register Region</text>
+<text x="320.0" y="294.0" text-anchor="middle" font-size="11" fill="#374151">GPIO, SPI, ADC, TIM, USART, RCC, AFIO, EXTI</text>
+<text x="146" y="284.0" text-anchor="end" font-size="11" font-family="'Consolas', 'SF Mono', monospace" fill="#374151">0x40000000</text>
+<text x="494" y="284.0" font-size="11" fill="#374151" font-style="italic">1 MB</text>
+<text x="320.0" y="346.5" text-anchor="middle" font-size="10" fill="#374151" font-style="italic">reserved</text>
+<rect x="160" y="355" width="320" height="80" rx="6" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.5"/>
+<text x="320.0" y="389.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">SRAM</text>
+<text x="320.0" y="409.0" text-anchor="middle" font-size="11" fill="#374151">read/write, stack, heap</text>
+<text x="146" y="399.0" text-anchor="end" font-size="11" font-family="'Consolas', 'SF Mono', monospace" fill="#374151">0x20000000</text>
+<text x="494" y="399.0" font-size="11" fill="#374151" font-style="italic">64 KB</text>
+<text x="320.0" y="451.5" text-anchor="middle" font-size="10" fill="#374151" font-style="italic">reserved</text>
+<rect x="160" y="460" width="320" height="90" rx="6" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="320.0" y="499.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">Flash Memory</text>
+<text x="320.0" y="519.0" text-anchor="middle" font-size="11" fill="#374151">Firmware code, constants, vector table</text>
+<text x="146" y="509.0" text-anchor="end" font-size="11" font-family="'Consolas', 'SF Mono', monospace" fill="#374151">0x08000000</text>
+<text x="494" y="509.0" font-size="11" fill="#374151" font-style="italic">256 KB</text>
+<text x="310.0" y="590" text-anchor="middle" font-size="13" font-weight="600" fill="#1F2937">STM32F107VC Address Space  ·  as emulated by Unicorn</text>
+</svg>

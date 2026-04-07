@@ -1,0 +1,141 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyQt
+*.ui.py
+*.qrc.py
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+software/build_output/
+# GCC toolchain not used (simulator uses Keil ARMCC 5 only)
+software/toolchain/
+*.axf
+*.elf
+*.bin
+*.hex
+*.o
+*.obj
+*.lst
+*.map
+*.d
+*.crf
+*.dep
+*.lnp
+*.bak
+*.plg
+*.tra
+*.htm
+*.scvd
+*.iex
+
+# Simulator specific
+simulator_config.json
+sim.log
+debug_log.txt
+*.pyc
+
+# Screenshots and debug images
+screenshot*.png
+debug*.png
+diag*.png
+grid*.png
+test*.png
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# Downloaded datasheets
+datasheets/*.pdf
+datasheets/*.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OneDrive
+*.cloud
+.OneDrive
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Archives (don't commit large zips)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# User config
+.user
+*.user
+*.suo
+*.ncb
+*.opt
+
+# C/C++ intermediates
+*.i
+*.s
+*.bc
+
+# LaTeX Documentation (Benutzerhandbuch)
+docs/handbuch/Benutzerhandbuch.log
+docs/handbuch/Benutzerhandbuch.out
+docs/handbuch/Benutzerhandbuch.tex
+docs/handbuch/Benutzerhandbuch.toc
+docs/handbuch/Benutzerhandbuch.aux
+docs/handbuch/Benutzerhandbuch.lof
+
+# Claude Code (AI assistant — local only, never push)
+.claude/
+
+# PyInstaller security patch backups
+*.bak_security
+
+# Keep prebuilt dist/ folder (contains distributable exe)
+!prebuilt/Programm/dist/
+!prebuilt/Programm/dist/**
+

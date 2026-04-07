@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="520" fill="#FFFFFF"/>
+<defs><marker id="arrS" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2937"/></marker><marker id="arrD" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect x="80.0" y="40" width="240" height="100" rx="10" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+<text x="200.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#7C2D12">Firmware</text>
+<text x="200.0" y="102" text-anchor="middle" font-size="11" fill="#7C2D12" opacity="0.85">STR R0, [GPIOE_ODR]</text>
+<rect x="380.0" y="40" width="240" height="100" rx="10" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<text x="500.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A5F">Unicorn Emulator</text>
+<text x="500.0" y="102" text-anchor="middle" font-size="11" fill="#1E3A5F" opacity="0.85">Hook: UC_HOOK_MEM_WRITE</text>
+<rect x="680.0" y="40" width="240" height="100" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+<text x="800.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#4C1D95">Python Hook</text>
+<text x="800.0" y="102" text-anchor="middle" font-size="11" fill="#4C1D95" opacity="0.85">_hook_periph_write()</text>
+<line x1="320.0" y1="90.0" x2="380.0" y2="90.0" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<line x1="620.0" y1="90.0" x2="680.0" y2="90.0" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<line x1="800.0" y1="140" x2="800.0" y2="280" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<rect x="680.0" y="280" width="240" height="100" rx="10" fill="#DCFCE7" stroke="#22C55E" stroke-width="2"/>
+<text x="800.0" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#14532D">Peripheral Model</text>
+<text x="800.0" y="342" text-anchor="middle" font-size="11" fill="#14532D" opacity="0.85">e.g. gpio_write() → ODR</text>
+<rect x="380.0" y="280" width="240" height="100" rx="10" fill="#CCFBF1" stroke="#14B8A6" stroke-width="2"/>
+<text x="500.0" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#134E4A">C Peripheral DLL</text>
+<text x="500.0" y="342" text-anchor="middle" font-size="11" fill="#134E4A" opacity="0.85">core.c → stm32_write()</text>
+<rect x="80.0" y="280" width="240" height="100" rx="10" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+<text x="200.0" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#4C1D95">ctypes Bridge</text>
+<text x="200.0" y="342" text-anchor="middle" font-size="11" fill="#4C1D95" opacity="0.85">stm32_write(hw,addr,val,sz)</text>
+<line x1="680.0" y1="330.0" x2="620.0" y2="330.0" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<line x1="380.0" y1="330.0" x2="320.0" y2="330.0" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<path d="M 200.0,280 L 200.0,260 Q 200.0,240 70.0,240 L 60.0,240 L 60.0,110.0 Q 60.0,90.0 80.0,90.0" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="8,5" marker-end="url(#arrD)"/>
+<text x="52.0" y="165.0" text-anchor="end" font-size="11" fill="#374151" transform="rotate(-90, 52.0, 165.0)">Read path (return value)</text>
+<line x1="80.0" y1="480" x2="120.0" y2="480" stroke="#1F2937" stroke-width="2" marker-end="url(#arrS)"/>
+<text x="130.0" y="485" font-size="12" fill="#1F2937">Write path (solid)</text>
+<line x1="300.0" y1="480" x2="340.0" y2="480" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="8,5" marker-end="url(#arrD)"/>
+<text x="350.0" y="485" font-size="12" fill="#374151">Read path (dashed)</text>
+</svg>
